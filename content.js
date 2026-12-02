@@ -83,6 +83,31 @@ window.SITE = {
   /* ---------- 5. EXPERIENCE ---------- */
   experience: [
     {
+      role: "Volunteer",
+      company: "Lit Chowk Season 5",
+      note: "India's first socio-cultural festival",
+      type: "Volunteer",
+      start: "Sep 2025",
+      end: "Jan 2026",
+      groups: [
+        {
+          title: "Event operations & coordination",
+          points: [
+            "Coordinated Audition Chowk across multiple colleges and venues in Indore, keeping events and participants on schedule.",
+            "Helped plan and run large-scale event operations with cross-functional teams.",
+          ],
+        },
+        {
+          title: "Guest relations & hospitality",
+          points: [
+            "Managed hotel bookings, hospitality and logistics for invited speakers, artists and dignitaries.",
+            "Supported outreach and scheduling with guests from Bollywood, the Armed Forces, media and other fields.",
+          ],
+        },
+      ],
+      tags: ["Event operations", "Logistics", "Stakeholder coordination"],
+    },
+    {
       role: "Administrative Manager",
       company: "Yog Sakshi Studio",
       note: "Online yoga & wellness platform",
@@ -108,31 +133,6 @@ window.SITE = {
         },
       ],
       tags: ["Revenue growth", "Financial tracking", "Customer retention", "Google Sheets", "Marketing"],
-    },
-    {
-      role: "Volunteer",
-      company: "Lit Chowk Season 5",
-      note: "India's first socio-cultural festival",
-      type: "Volunteer",
-      start: "Sep 2025",
-      end: "Jan 2026",
-      groups: [
-        {
-          title: "Event operations & coordination",
-          points: [
-            "Coordinated Audition Chowk across multiple colleges and venues in Indore, keeping events and participants on schedule.",
-            "Helped plan and run large-scale event operations with cross-functional teams.",
-          ],
-        },
-        {
-          title: "Guest relations & hospitality",
-          points: [
-            "Managed hotel bookings, hospitality and logistics for invited speakers, artists and dignitaries.",
-            "Supported outreach and scheduling with guests from Bollywood, the Armed Forces, media and other fields.",
-          ],
-        },
-      ],
-      tags: ["Event operations", "Logistics", "Stakeholder coordination"],
     },
   ],
 
